@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: enjoy-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/enjoy_dev
+    username: enjoy
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+  flyway:
+    enabled: true
