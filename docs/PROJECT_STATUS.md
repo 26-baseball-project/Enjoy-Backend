@@ -1,6 +1,6 @@
 # Enjoy 프로젝트 진행 상태
 
-마지막 갱신: 2026-11-29 한국 시간. 현재 단계: 백엔드 초기 환경 확인 완료 후 AI 인계 문서 작성, Git 초기화 전.
+마지막 갱신: 2026-11-29 한국 시간. 현재 단계: 백엔드 초기 환경 확인 완료 후 AI 인계 문서 작성, Git 초기 커밋 완료, GitHub 인증 실패로 푸시 대기.
 
 ## 확인된 완료
 
@@ -16,8 +16,9 @@
 
 ## 아직 미완료 또는 미검증
 
-- [ ] Git init·원격 저장소 연결·초기 commit/push. 사용자 git status는 not a git repository.
-- [ ] 비밀값 제외를 포함한 첫 commit 검토. 파일 이름 존재만으로 안전하다고 단정하지 않음.
+- [x] Git init(main)·원격 연결·초기 커밋 be53773 완료. 원격 주소: https://github.com/26-baseball-project/Enjoy-Backend.git
+- [ ] 초기 push: GitHub Invalid username or token 오류. Credential Manager 재로그인 필요. 원격 반영 완료로 보고하지 않음.
+- [x] 초기 커밋 파일명·설정의 credential 패턴 검토. .env·IDE·빌드 제외 및 DB_PASSWORD 환경변수 참조 확인. 코드 테스트는 새로 실행하지 않음.
 - [ ] DB_PASSWORD를 안전하게 설정한 테스트 실행. compileJava는 사용자 성공 보고이나 clean test 통과 근거 없음.
 - [ ] 재시작 시 Flyway 재실행 없음 확인 및 저장된 마이그레이션 이력 조회.
 - [ ] Actuator health HTTP 응답 직접 확인. 서버 시작 로그만 확인됨.
@@ -52,3 +53,6 @@ DB_PASSWORD 오타 해결, psql·Spring 연결 성공, V1 적용 및 59개 테�
 
 ### 2026-11-27
 요구사항 v4·피그마 정책·ERD V2 설계 진행. 설계 반영과 실제 기능 구현을 분리해 기록.
+
+### 2026-11-29 Git 초기 저장
+원격은 빈 저장소로 조회됨. main 초기화·원격 연결·README 작성·초기 커밋 완료. 푸시는 저장된 GitHub 인증 거부로 실패. 사용자 브라우저 재인증 후 git push -u origin main 필요. 기능·DB·V1 변경 없음. 요구사항 문서 끝 공백행 정리.

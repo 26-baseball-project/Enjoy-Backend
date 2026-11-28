@@ -43,4 +43,4 @@ IntelliJ Project SDK와 Gradle JVM을17로 맞추고 실행 설정에 DB_PASSWOR
 - 상세 요구사항은 저장소의 `docs/REQUIREMENTS.md`에서 읽는다.
 - 피그마: https://stamp-morse-04958920.figma.site
 - 원본 명세 v4는 작성 PC의 `C:\Users\cheay\Desktop\취향_공유_플랫폼_상세_요구사항_명세서_v4.docx`에서 확인했다. 동료 PC에 이 경로가 있다고 가정하지 않는다.
-- Git 원격 주소는 아직 미확정. 야구 조직·저장소 주소를 자동으로 연결하지 않는다.
+- 사용자 지정 원격: https://github.com/26-baseball-project/Enjoy-Backend.git (야구 조직 이름은 유지하되 Enjoy 전용 저장소). 로컬 main 연결 완료, 푸시 인증 상태는 PROJECT_STATUS 참조.
