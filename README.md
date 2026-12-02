@@ -44,3 +44,8 @@
 - [새 AI 채팅 시작 방법](docs/HANDOFF.md)
 
 실제 비밀번호·토큰·API 키와 `.env`, IDE 설정·빌드 산출물은 커밋하지 않습니다. 두 사람은 각자 로컬 DB에서 개발하고 같은 Flyway 이력을 사용합니다.
+
+팀원은 [로컬 환경 설정 가이드](docs/TEAM_SETUP.md)를 따라 저장소 복제·로컬 DB·실행 환경변수를 준비합니다.
+
+
+공통 API·목록·시간·리뷰 확정 기준은 [COMMON_API_CONTRACT.md](docs/COMMON_API_CONTRACT.md)를 확인합니다. 정책 확정과 실제 구현 상태는 진행 문서에서 구분합니다.

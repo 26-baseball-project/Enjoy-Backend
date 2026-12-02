@@ -44,3 +44,9 @@ IntelliJ Project SDK와 Gradle JVM을17로 맞추고 실행 설정에 DB_PASSWOR
 - 피그마: https://stamp-morse-04958920.figma.site
 - 원본 명세 v4는 작성 PC의 `C:\Users\cheay\Desktop\취향_공유_플랫폼_상세_요구사항_명세서_v4.docx`에서 확인했다. 동료 PC에 이 경로가 있다고 가정하지 않는다.
 - 사용자 지정 원격: https://github.com/26-baseball-project/Enjoy-Backend.git (야구 조직 이름은 유지하되 Enjoy 전용 저장소). 로컬 main 연결 완료, 푸시 인증 상태는 PROJECT_STATUS 참조.
+
+2026-12-02 확인: 프론트는 Next.js16.4.6·React19.3.0·Tailwind4.3.3·TypeScript5.9.3·ESLint9.39.5(잠금파일), 포트3000. 과거 React/Vite 제안은 대체됨. 협업은 docs/DEVELOPMENT_CONVENTION.md 적용.
+
+## 확정 공통 기준
+
+2026-12-02 승인. docs/COMMON_API_CONTRACT.md 참조. 응답·오류·페이지·시간·PR 기준은 더 이상 공통 미정 사항이 아니다. 이미지 로컬 저장→저장소 분리→배포 시S3 연결 방향 확정. 세부 경로·API는 기능 착수 시 명세화. 사용자 공통 백엔드, 팀원 공통 프론트 초기 구성. CodeRabbit은 Private·무료만 사용한다. 실제 구현과 설치는 아직 별도 단계다.
